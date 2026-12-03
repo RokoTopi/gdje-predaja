@@ -10,3 +10,10 @@ Doma sam napravio git repo i commitao Matejev dizajn.
 Problemi: prvi `git commit` je pao s `fatal: unable to auto-detect email address`. Nisam imao postavljen `user.name` i `user.email`. Postavio sam ih s `git config` i onda je prošlo.
 Provjera: `git log --oneline` -> 1 commit.
 Dalje: plan po taskovima (Matej) i rokovi (Nikola).
+
+## 2026-12-03 (četvrtak, doma)
+Matej je poslao `docs/gdje-plan.md` (svi taskovi od 1 do 15) i `docs/TEHNOLOGIJA.md`. Nikola je poslao `docs/PLAN-RADA.md` s rokovima. Za datume praznika je gledao odluku ministarstva za 2026./2027. Ja sam to samo commitao.
+
+Odluka: `LAUNCH_DATE` (prvi dan igre) je 19.4.2027., kad počinje beta. Prije toga igra ionako neće biti gotova.
+Problemi: nije bilo.
+Dalje: Task 1. Ja radim testove, Patrik konstante i stranicu.
