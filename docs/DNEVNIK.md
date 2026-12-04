@@ -17,3 +17,10 @@ Matej je poslao `docs/gdje-plan.md` (svi taskovi od 1 do 15) i `docs/TEHNOLOGIJA
 Odluka: `LAUNCH_DATE` (prvi dan igre) je 19.4.2027., kad počinje beta. Prije toga igra ionako neće biti gotova.
 Problemi: nije bilo.
 Dalje: Task 1. Ja radim testove, Patrik konstante i stranicu.
+
+## 2026-12-04 (petak, doma)
+Radio sam sustav za JS testove: `tests/assert.js` (naš mali assert jer ne koristimo npm), `tests/index.html` koji pokrene sve testove, `tests/run_js_tests.py` koji otvori tu stranicu u Chromeu bez prozora (Playwright) i `tests/test_js.py` da i `pytest` pokrene JS testove. Napisao sam i `tests/config.test.js`, iako `config.js` još ne postoji.
+
+Problemi: `python3 -m pip install pytest` -> `No module named pip`. Napravio sam virtualno okruženje (`python3 -m venv .venv`) i tamo instalirao `pytest` i `playwright`. Verzije sam zapisao u `requirements-dev.txt`. Playwright koristi Chrome koji je već instaliran (`channel="chrome"`), pa ne treba skidati njegov preglednik.
+Provjera: `.venv/bin/python tests/run_js_tests.py` -> `FAIL ./config.test.js > (load)`, izlazni kod 1. Tako i treba biti dok Patrik ne napravi `config.js`.
+Dalje: Patrik radi `src/config.js`.

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <title>Gdje? JS testovi</title>
+  <style>
+    body { font-family: monospace; background: #111; color: #ddd; padding: 1rem; }
+    .ok { color: #6c6; } .fail { color: #f66; }
+  </style>
+</head>
+<body>
+  <h1>JS testovi</h1>
+  <pre id="out">Pokrećem…</pre>
+  <script type="module">
+    import { runRegistered } from "./assert.js";
+
+    // svaku novu testnu datoteku dodaj ovdje
+    const FILES = [
+      "./config.test.js",
+    ];
+
+    const results = [];
+    for (const file of FILES) {
+      try {
+        await import(file);
+        results.push(...(await runRegistered(file)));
+      } catch (e) {
+        results.push({ file, name: "(load)", ok: false, error: String(e && e.message) });
+      }
+    }
+
+    const out = document.getElementById("out");
+    out.innerHTML = "";
+    for (const r of results) {
+      const line = document.createElement("div");
+      line.className = r.ok ? "ok" : "fail";
+      line.textContent = `${r.ok ? "PASS" : "FAIL"} ${r.file} > ${r.name}${r.ok ? "" : ": " + r.error}`;
+      out.appendChild(line);
+    }
+    window.__TEST_RESULTS__ = results;
+  </script>
+</body>
+</html>
