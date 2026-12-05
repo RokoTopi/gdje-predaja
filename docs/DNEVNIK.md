@@ -24,3 +24,10 @@ Radio sam sustav za JS testove: `tests/assert.js` (naš mali assert jer ne koris
 Problemi: `python3 -m pip install pytest` -> `No module named pip`. Napravio sam virtualno okruženje (`python3 -m venv .venv`) i tamo instalirao `pytest` i `playwright`. Verzije sam zapisao u `requirements-dev.txt`. Playwright koristi Chrome koji je već instaliran (`channel="chrome"`), pa ne treba skidati njegov preglednik.
 Provjera: `.venv/bin/python tests/run_js_tests.py` -> `FAIL ./config.test.js > (load)`, izlazni kod 1. Tako i treba biti dok Patrik ne napravi `config.js`.
 Dalje: Patrik radi `src/config.js`.
+
+## 2026-12-05 (subota, doma)
+Patrik je napravio `src/config.js`, `src/main.js`, `index.html` i `.gitignore` i poslao mi ih. Ubacio sam ih i pokrenuo testove. Napravili smo i prazne mape `vendor/`, `server/`, `scripts/`, `data/questions/` (s `.gitkeep` da ih git spremi).
+
+Problemi: nije bilo.
+Provjera: `.venv/bin/python tests/run_js_tests.py` -> `6 passed, 0 failed`; `.venv/bin/python -m pytest -q` -> `1 passed`. `index.html` preko `python3 -m http.server` pokazuje "Gdje? 5 rundi dnevno. Igra je još u izradi."
+Dalje: Nikola da pokrene testove kod sebe.
