@@ -31,3 +31,10 @@ Patrik je napravio `src/config.js`, `src/main.js`, `index.html` i `.gitignore` i
 Problemi: nije bilo.
 Provjera: `.venv/bin/python tests/run_js_tests.py` -> `6 passed, 0 failed`; `.venv/bin/python -m pytest -q` -> `1 passed`. `index.html` preko `python3 -m http.server` pokazuje "Gdje? 5 rundi dnevno. Igra je još u izradi."
 Dalje: Nikola da pokrene testove kod sebe.
+
+## 2026-12-06 (nedjelja, doma)
+Poslao sam Nikoli projekt kao zip (repo još nije na GitHubu). Napravio je `.venv` po README-u i pokrenuo testove. Kod njega sve prolazi. Matej je napisao `README.md`. Petar je pročitao kako izgledaju GeoNames podaci i licencu (CC BY 4.0, treba atribucija). To smo dodali u README.
+
+Problemi: nije bilo.
+Provjera (Nikola): `python -m pytest -q` -> `1 passed`.
+Dalje: izvještaj za utorak.
