@@ -38,3 +38,9 @@ Poslao sam Nikoli projekt kao zip (repo još nije na GitHubu). Napravio je `.ven
 Problemi: nije bilo.
 Provjera (Nikola): `python -m pytest -q` -> `1 passed`.
 Dalje: izvještaj za utorak.
+
+## 2026-12-07 (ponedjeljak, doma)
+Matej je napisao `docs/IZVJESTAJI.md` s izvještajem za prvu provjeru. Prošli smo ga preko poruka i dogovorili što tko pokazuje sutra. Ja pokazujem testove, Nikola plan.
+
+Problemi: nije bilo.
+Dalje: provjera 8.12. Poslije toga Task 2 (Patrik) i Task 3 (ja).
