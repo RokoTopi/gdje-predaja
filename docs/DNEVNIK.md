@@ -44,3 +44,14 @@ Matej je napisao `docs/IZVJESTAJI.md` s izvještajem za prvu provjeru. Prošli s
 
 Problemi: nije bilo.
 Dalje: provjera 8.12. Poslije toga Task 2 (Patrik) i Task 3 (ja).
+
+## 2026-12-08 (utorak, škola, prva provjera)
+Prva provjera. Pokazali smo dizajn, plan rada i testove (`python -m pytest` -> `1 passed`, `tests/run_js_tests.py` -> `6 passed, 0 failed`). Nikola je objasnio raspored do svibnja. Isti dan smo repo pushali na GitHub.
+
+Na drugom satu smo podijelili posao za razdoblje 2: Patrik Task 2 i početak Taska 4, ja testove za to i Task 3, Petar pitanja za `sample.csv`, Nikola pokreće testove i pomaže Petru, Matej README i izvještaj.
+Problemi: nije bilo.
+
+## 2026-12-09 (srijeda, doma)
+Napisao sam testove za Task 2 (`tests/distance.test.js`, `tests/scoring.test.js`) po planu i dodao ih u `tests/index.html`. Patrik još nije poslao kod.
+Provjera: `.venv/bin/python tests/run_js_tests.py` -> `6 passed, 2 failed`. Obje datoteke padaju na `(load)` jer `distance.js` i `scoring.js` ne postoje. Tako i treba.
+Dalje: Patrik piše `src/geo/distance.js` i `src/game/scoring.js`.
