@@ -54,7 +54,7 @@ Datoteke: `src/geo/distance.js`, `src/game/scoring.js`, testovi `tests/distance.
 - `distanceKm(a, b)`: udaljenost dviju točaka `{lat, lon}` u km (haversine, R = 6371).
 - `scoreForDistance(km)`: bodovi. Za negativno ili `NaN` baca `RangeError`.
 
-Testovi: ista točka je 0 km; od (0,0) do (0,1) je 111.19 km (±0.1); Zagreb (45.815, 15.982) do Beograda (44.787, 20.449) je između 380 i 400 km; 0 km daje 5000; 150 km daje 1839; 2000 km daje 0; 10 km daje više od 11 km; -1 i `NaN` bacaju `RangeError`.
+Testovi: ista točka je 0 km; od (0,0) do (0,1) je 111.19 km (±0.1); Zagreb (45.815, 15.982) do Beograda (44.787, 20.449) je između 360 i 375 km (zračna linija je oko 368 km; prvo je pisalo 380–400, što je bliže udaljenosti cestom); 0 km daje 5000; 150 km daje 1839; 2000 km daje 0; 10 km daje više od 11 km; -1 i `NaN` bacaju `RangeError`.
 
 ### Task 3: Pitanja, provjera, CSV u JSON
 
