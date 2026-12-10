@@ -55,3 +55,10 @@ Problemi: nije bilo.
 Napisao sam testove za Task 2 (`tests/distance.test.js`, `tests/scoring.test.js`) po planu i dodao ih u `tests/index.html`. Patrik još nije poslao kod.
 Provjera: `.venv/bin/python tests/run_js_tests.py` -> `6 passed, 2 failed`. Obje datoteke padaju na `(load)` jer `distance.js` i `scoring.js` ne postoje. Tako i treba.
 Dalje: Patrik piše `src/geo/distance.js` i `src/game/scoring.js`.
+
+## 2026-12-10 (četvrtak, doma)
+Patrik je poslao `distance.js` (haversine formula) i `scoring.js`. Nikola je pokrenuo testove.
+
+Problemi: pao je jedan test: `FAIL ./distance.test.js > Zagreb - Beograd je između 380 i 400 km: dobiveno 367.539...`. Prvo smo mislili da Patrikova formula ne valja, ali ostali testovi za udaljenost prolaze (ista točka 0 km, 1° na ekvatoru 111.19 km). Provjerio sam na kalkulatoru udaljenosti na internetu: zračna linija Zagreb–Beograd je stvarno oko 368 km. Kriv je bio raspon u planu, 380–400 je više kao udaljenost cestom. Promijenio sam test na 360–375, a Matej je ispravio `docs/gdje-plan.md`.
+Provjera (Nikola): `python tests/run_js_tests.py` -> `15 passed, 0 failed`.
+Dalje: Task 3.
