@@ -62,3 +62,10 @@ Patrik je poslao `distance.js` (haversine formula) i `scoring.js`. Nikola je pok
 Problemi: pao je jedan test: `FAIL ./distance.test.js > Zagreb - Beograd je između 380 i 400 km: dobiveno 367.539...`. Prvo smo mislili da Patrikova formula ne valja, ali ostali testovi za udaljenost prolaze (ista točka 0 km, 1° na ekvatoru 111.19 km). Provjerio sam na kalkulatoru udaljenosti na internetu: zračna linija Zagreb–Beograd je stvarno oko 368 km. Kriv je bio raspon u planu, 380–400 je više kao udaljenost cestom. Promijenio sam test na 360–375, a Matej je ispravio `docs/gdje-plan.md`.
 Provjera (Nikola): `python tests/run_js_tests.py` -> `15 passed, 0 failed`.
 Dalje: Task 3.
+
+## 2026-12-12 (subota, doma)
+Krenuo sam s Taskom 3. Napisao sam testove `tests/test_validate_questions.py` (13 testova, sve što piše u planu) i `data/questions/sample.csv` koji ima samo zaglavlje. U njega će Petar upisivati pitanja.
+
+Odluka: pitanja pišemo u CSV, ne odmah u JSON, jer CSV Petar može otvoriti u tabličnom programu, a JSON je lako pokvariti jednim zarezom.
+Provjera: `.venv/bin/python -m pytest -q` -> greška kod učitavanja `tests/test_validate_questions.py`: `No module named 'build_questions'`. Skripte još ne postoje, pa je to očekivano.
+Dalje: `scripts/validate_questions.py` i `scripts/build_questions.py`.
