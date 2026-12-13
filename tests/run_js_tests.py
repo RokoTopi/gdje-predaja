@@ -1,4 +1,4 @@
-# Otvori tests/index.html u Chromeu bez prozora (Playwright) i pročita rezultate.
+# Otvori tests/index.html u Chromeu (ili Chromiumu) bez prozora (Playwright) i pročita rezultate.
 # .venv/bin/python tests/run_js_tests.py  -> izlazni kod 0 ako sve prođe
 
 import functools
@@ -7,6 +7,7 @@ import sys
 import threading
 from pathlib import Path
 
+from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,6 +20,15 @@ class _QuietHandler(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+def _launch_browser(p):
+    # Prvo probaj instalirani Google Chrome. Ako ga nema (npr. na Raspberry Piju),
+    # uzmi Playwrightov Chromium (instalira se s: python -m playwright install chromium).
+    try:
+        return p.chromium.launch(channel="chrome", headless=True)
+    except PlaywrightError:
+        return p.chromium.launch(headless=True)
+
+
 def run_js_tests():
     # Vraća listu [{file, name, ok, error}, ...]
     # Port 0 znači: daj bilo koji slobodan port.
@@ -28,7 +38,7 @@ def run_js_tests():
     thread.start()
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(channel="chrome", headless=True)
+            browser = _launch_browser(p)
             try:
                 page = browser.new_page()
                 page_errors = []

@@ -69,3 +69,10 @@ Krenuo sam s Taskom 3. Napisao sam testove `tests/test_validate_questions.py` (1
 Odluka: pitanja pišemo u CSV, ne odmah u JSON, jer CSV Petar može otvoriti u tabličnom programu, a JSON je lako pokvariti jednim zarezom.
 Provjera: `.venv/bin/python -m pytest -q` -> greška kod učitavanja `tests/test_validate_questions.py`: `No module named 'build_questions'`. Skripte još ne postoje, pa je to očekivano.
 Dalje: `scripts/validate_questions.py` i `scripts/build_questions.py`.
+
+## 2026-12-13 (nedjelja, doma)
+Nikola je probao testove na Raspberry Piju 5 (Raspberry Pi OS 64-bit, bez ekrana, spojen preko SSH-a), jer će tamo biti server. Napravio je `.venv` i instalirao pakete po README-u.
+
+Problemi: `python3 tests/run_js_tests.py` je pao s `Chromium distribution 'chrome' is not found`. Google Chrome ne postoji za Linux na ARM-u, a mi smo u `run_js_tests.py` tražili baš Chrome. Dodao sam funkciju `_launch_browser`: prvo proba Chrome, a ako ga nema, uzme Playwrightov Chromium. Nikola je na Piju jednom pokrenuo `python3 -m playwright install --with-deps chromium`.
+Provjera (Nikola, na Piju): `python3 tests/run_js_tests.py` -> `15 passed, 0 failed`. Kod mene i dalje ide preko Chromea: `15 passed, 0 failed`.
+Dalje: skripte za pitanja.
