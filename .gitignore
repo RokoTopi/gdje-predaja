@@ -4,3 +4,4 @@ __pycache__/
 *.pmtiles
 data/raw/
 data/results.json
+src/data/questions.json

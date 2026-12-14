@@ -76,3 +76,11 @@ Nikola je probao testove na Raspberry Piju 5 (Raspberry Pi OS 64-bit, bez ekrana
 Problemi: `python3 tests/run_js_tests.py` je pao s `Chromium distribution 'chrome' is not found`. Google Chrome ne postoji za Linux na ARM-u, a mi smo u `run_js_tests.py` tražili baš Chrome. Dodao sam funkciju `_launch_browser`: prvo proba Chrome, a ako ga nema, uzme Playwrightov Chromium. Nikola je na Piju jednom pokrenuo `python3 -m playwright install --with-deps chromium`.
 Provjera (Nikola, na Piju): `python3 tests/run_js_tests.py` -> `15 passed, 0 failed`. Kod mene i dalje ide preko Chromea: `15 passed, 0 failed`.
 Dalje: skripte za pitanja.
+
+## 2026-12-14 (ponedjeljak, doma)
+Napisao sam `scripts/validate_questions.py` (provjera svakog retka: id, tekst, koordinate unutar okvira karte, težina, izvor, true/false) i `scripts/build_questions.py` (čita sve `data/questions/*.csv` i piše `src/data/questions.json`; ako ima grešaka, ispiše ih i izađe s kodom 1).
+
+Odluka: okvir karte je sad zapisan na dva mjesta, u `src/config.js` i u `validate_questions.py`, jer Python ne može čitati JS datoteku. Uz oba je komentar da se mijenjaju zajedno. `questions.json` ne ide u git, jer se uvijek napravi iz CSV-a.
+Problemi: nije bilo.
+Provjera: `.venv/bin/python -m pytest -q` -> `14 passed`; `python3 scripts/build_questions.py` -> `0 pitanja -> src/data/questions.json` (`sample.csv` je još prazan). Probao sam i s jednim namjerno krivim retkom (Budimpešta bez izvora) -> ispisao je `lat` i `source` grešku, izlazni kod 1.
+Dalje: Task 4.
