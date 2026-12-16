@@ -84,3 +84,10 @@ Odluka: okvir karte je sad zapisan na dva mjesta, u `src/config.js` i u `validat
 Problemi: nije bilo.
 Provjera: `.venv/bin/python -m pytest -q` -> `14 passed`; `python3 scripts/build_questions.py` -> `0 pitanja -> src/data/questions.json` (`sample.csv` je još prazan). Probao sam i s jednim namjerno krivim retkom (Budimpešta bez izvora) -> ispisao je `lat` i `source` grešku, izlazni kod 1.
 Dalje: Task 4.
+
+## 2026-12-16 (srijeda, škola)
+Na satu su Nikola i Petar prošli kroz upute za pitanja koje sam Petru poslao: CSV kolone, kako se koordinate uzmu s OpenStreetMapa i pravila za pop pitanja. Petar je krenuo s geo pitanjima. S Patrikom sam dogovorio početak Taska 4: on piše `toDateKey` i `dayIndex`, ja testove. Matej je pitao kako se pokreće `build_questions.py`, da to upiše u README.
+
+Ponovili smo ono što smo od početka govorili: pitanja u dokumentaciji i testovima su samo formalni primjeri, a prava pitanja će biti više kao memovi, out of pocket. Zna ih samo tim i iznenađenje su za kraj. Zato sam u `.gitignore` dodao da se od CSV-ova u `data/questions/` u git sprema samo `sample.csv` s primjerima, a Matej je to napisao u dizajn (točka 6.1) i plan.
+Odluka: prava pitanja idu u posebnu datoteku (npr. `data/questions/tajna.csv`) koju git ne vidi, a na Pi se kopira ručno.
+Problemi: nije bilo.

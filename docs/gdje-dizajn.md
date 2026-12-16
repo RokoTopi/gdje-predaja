@@ -55,6 +55,14 @@ Za igranje u školi server se vrti na **Raspberry Pi 5** (Raspberry Pi OS 64-bit
 - Pravila: samo javne osobe i događaji koji su javno poznati. Nema privatnih osoba, maloljetnika, kućnih adresa ni neprovjerenih optužbi. Psovke su ok, ali ih označimo s `offensive=true` da ih možemo isključiti.
 - CSV kolone: `id,text,placeName,lat,lon,category,difficulty,source,verified,offensive,note` (category: geo/pop/meme, difficulty: 1–3).
 
+### 6.1 Prava pitanja nisu "normalna" (da se zna)
+
+Ovo nije novo, tako je od početka, ali pišemo jasnije da ne bude zabune:
+- Pitanja koja se spominju u dokumentaciji i testovima ("Gdje je Mostar?", "Gdje je Split?") su samo **formalni primjeri** da se vidi kako sustav radi. To nisu prava pitanja iz igre.
+- Prava pitanja neće biti obična geografija. Bit će više kao **memovi, out of pocket** pitanja: stvari s interneta koje svi znamo i kojima ćemo se smijati.
+- Prava pitanja zna **samo tim**. To je iznenađenje za kraj, pa ne idu na GitHub ni u dokumentaciju (vidi `.gitignore`). U repou je samo `data/questions/sample.csv` s formalnim primjerima.
+- Pravila iz točke 6 vrijede i za njih: samo javne osobe i javno poznate stvari, bez privatnih osoba, maloljetnika, adresa i neprovjerenih optužbi, a psovke se označe s `offensive=true`.
+
 ## 7. Izgled
 
 Tamna podloga, naslov kao žuta tabla s imenom mjesta, zeleni gumb sa žutim rubom, mono font. Ideja je s dokle.eu, ali njihove slike i kod ne kopiramo.

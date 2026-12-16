@@ -5,3 +5,6 @@ __pycache__/
 data/raw/
 data/results.json
 src/data/questions.json
+# prava pitanja zna samo tim, u repo ide samo sample.csv s primjerima
+data/questions/*.csv
+!data/questions/sample.csv

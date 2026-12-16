@@ -60,6 +60,8 @@ Testovi: ista točka je 0 km; od (0,0) do (0,1) je 111.19 km (±0.1); Zagreb (45
 
 Datoteke: `scripts/validate_questions.py`, `scripts/build_questions.py`, `data/questions/sample.csv` (20 geo + 5 pop), test `tests/test_validate_questions.py`.
 
+`sample.csv` ima samo formalne primjere za testiranje. Prava pitanja (memovi, out of pocket) zna samo tim i ne idu u git, vidi dizajn, točka 6.1.
+
 - `validate_questions(rows)` vraća `(valid, errors)`. Svaka greška počinje s `id` retka i imenom polja.
 - `build_questions.py` čita sve `data/questions/*.csv`, nepoznate kolone preskače, piše `src/data/questions.json`. Ako ima grešaka, ispiše ih i izađe s kodom 1.
 
@@ -134,6 +136,8 @@ Iz GeoNames podataka za HR, SI, BA, RS, ME, MK, XK uzmemo naselja. Težina: 100 
 Datoteke: `scripts/import_research.py`, `scripts/question_stats.py`, `docs/PITANJA.md`, `data/questions/pop-curated.csv`.
 
 Uvoz pitanja iz istraživanja (svako s izvorom), `verified` je uvijek false dok ga netko drugi ne provjeri. Statistika ispisuje broj pitanja po kategoriji, težini i provjeri.
+
+Ovo su prava pitanja za igru, više memovi nego formalna pitanja. Zna ih samo tim (iznenađenje za kraj), pa njihove CSV datoteke ne idu na GitHub. Statistika smije pokazati brojeve, ali ne i sama pitanja.
 
 ### Task 12: Izgled
 
