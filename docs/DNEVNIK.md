@@ -91,3 +91,9 @@ Na satu su Nikola i Petar prošli kroz upute za pitanja koje sam Petru poslao: C
 Ponovili smo ono što smo od početka govorili: pitanja u dokumentaciji i testovima su samo formalni primjeri, a prava pitanja će biti više kao memovi, out of pocket. Zna ih samo tim i iznenađenje su za kraj. Zato sam u `.gitignore` dodao da se od CSV-ova u `data/questions/` u git sprema samo `sample.csv` s primjerima, a Matej je to napisao u dizajn (točka 6.1) i plan.
 Odluka: prava pitanja idu u posebnu datoteku (npr. `data/questions/tajna.csv`) koju git ne vidi, a na Pi se kopira ručno.
 Problemi: nije bilo.
+
+## 2026-12-17 (četvrtak, doma)
+Napisao sam testove `tests/daily.test.js` (6 testova) i dodao ih u `tests/index.html`.
+
+Problemi: u prvom testu sam napisao `new Date(2027, 4, 19)` za 19. travnja, ali u JS-u mjeseci idu od 0, pa je to 19. svibnja. Primijetio sam kad sam testu dodavao komentar. Ispravio sam na `new Date(2027, 3, 19, 23, 59)` i ostavio komentar u testu da se to ne ponovi.
+Provjera: `.venv/bin/python tests/run_js_tests.py` -> `15 passed, 1 failed` (`./daily.test.js > (load)`, `daily.js` još ne postoji).
