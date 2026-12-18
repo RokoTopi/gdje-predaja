@@ -97,3 +97,9 @@ Napisao sam testove `tests/daily.test.js` (6 testova) i dodao ih u `tests/index.
 
 Problemi: u prvom testu sam napisao `new Date(2027, 4, 19)` za 19. travnja, ali u JS-u mjeseci idu od 0, pa je to 19. svibnja. Primijetio sam kad sam testu dodavao komentar. Ispravio sam na `new Date(2027, 3, 19, 23, 59)` i ostavio komentar u testu da se to ne ponovi.
 Provjera: `.venv/bin/python tests/run_js_tests.py` -> `15 passed, 1 failed` (`./daily.test.js > (load)`, `daily.js` još ne postoji).
+
+## 2026-12-18 (petak, doma)
+Patrik je poslao `src/game/daily.js` s `toDateKey` i `dayIndex`. `dayIndex` računa razliku u UTC-u, da prelazak na ljetno vrijeme ne pomakne broj dana. Nikola je pokrenuo sve testove.
+Problemi: nije bilo.
+Provjera (Nikola): `python -m pytest -q` -> `14 passed`; `python tests/run_js_tests.py` -> `21 passed, 0 failed`.
+Dalje: `pickDaily` u razdoblju 3.
