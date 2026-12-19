@@ -2,14 +2,14 @@
 
 Igra u pregledniku. Svaki dan dobiješ 5 pitanja tipa "Gdje je Mostar?", staviš pin na kartu bivše Jugoslavije i dobiješ bodove po tome koliko si blizu. Igra radi bez interneta. Za igranje u razredu pokrećemo je na Raspberry Pi-ju, a svi ostali je otvore u pregledniku na svom računalu.
 
-Zasad je gotova samo osnova: mape, konstante igre i testovi. Same igre još nema.
+Zasad je gotova osnova (konstante, testovi), računanje udaljenosti i bodova i provjera pitanja. Karte i ekrana još nema.
 
 Sva dokumentacija je u `docs/`.
 
 ## Što treba
 
 - Python 3
-- Google Chrome (za JS testove)
+- Google Chrome ili Chromium (za JS testove)
 
 ## Postavljanje
 
@@ -36,7 +36,27 @@ py -m venv .venv
 
 Na Windowsima umjesto `.venv/bin/python` piše se `.venv\Scripts\python`.
 
+JS testovi prvo traže instalirani Google Chrome. Ako ga nema (npr. na Raspberry Piju), uzmu Playwrightov Chromium. Njega jednom instaliraš ovako:
+
+```bash
+.venv/bin/python -m playwright install --with-deps chromium
+```
+
+Radi i na Piju bez ekrana, jer se preglednik ne otvara u prozoru.
+
 JS testove možeš otvoriti i sam u pregledniku (`tests/index.html`), ali samo preko lokalnog servera, ne dvoklikom.
+
+## Pitanja
+
+Pitanja su u `data/questions/*.csv`. Kolone: `id,text,placeName,lat,lon,category,difficulty,source,verified,offensive,note`.
+
+```bash
+python3 scripts/build_questions.py
+```
+
+Ova naredba provjeri sva pitanja i napravi `src/data/questions.json`. Ako neko pitanje ima grešku, ispiše koje i u kojem polju, a JSON se ne radi. `questions.json` ne ide u git jer se uvijek može napraviti iz CSV-a.
+
+U repou je samo `sample.csv` s formalnim primjerima. Prava pitanja nisu takva: bit će više kao memovi. Zna ih samo tim, jer su iznenađenje za kraj, pa sve ostale CSV datoteke u `data/questions/` git preskače.
 
 ## Pokretanje
 

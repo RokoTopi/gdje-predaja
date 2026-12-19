@@ -103,3 +103,7 @@ Patrik je poslao `src/game/daily.js` s `toDateKey` i `dayIndex`. `dayIndex` rač
 Problemi: nije bilo.
 Provjera (Nikola): `python -m pytest -q` -> `14 passed`; `python tests/run_js_tests.py` -> `21 passed, 0 failed`.
 Dalje: `pickDaily` u razdoblju 3.
+
+## 2026-12-19 (subota, doma)
+Matej je ažurirao `README.md`: Chromium na Piju, kako se rade pitanja (`build_questions.py`).
+Problemi: nije bilo.
