@@ -107,3 +107,7 @@ Dalje: `pickDaily` u razdoblju 3.
 ## 2026-12-19 (subota, doma)
 Matej je ažurirao `README.md`: Chromium na Piju, kako se rade pitanja (`build_questions.py`).
 Problemi: nije bilo.
+
+## 2026-12-20 (nedjelja, doma)
+Nikola je ažurirao `docs/PLAN-RADA.md` (dio "Promjene plana"): razdoblje 2 je išlo po planu, `pickDaily` ostaje za razdoblje 3, a Petrova pitanja još nisu gotova.
+Problemi: nije bilo.

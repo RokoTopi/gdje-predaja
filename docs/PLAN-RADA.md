@@ -6,7 +6,7 @@ Piše: Nikola. Plan je cilj, nije zapis. Ako nešto kasni ili ide drugačije, mi
 
 - Roko: najviše koda, i kod za testove.
 - Patrik: kod (logika igre, ekrani, izgled).
-- Petar: kod i pitanja. Specijalizira se za pitanja (CSV, provjera lokacija).
+- Petar: kod i pitanja. Specijalizira se za pitanja (CSV, provjera lokacija). Prava pitanja (memovi, out of pocket) zna samo tim i ona su iznenađenje za kraj, vidi `gdje-dizajn.md`, točka 6.1.
 - Nikola (ja): plan i rokovi, pokrećem testove i javljam što pada, pomažem Petru s kodom.
 - Matej: dokumentacija i izvještaji za provjere.
 
@@ -77,4 +77,10 @@ Testove nakon svakog taska pokrećem ja na svom računalu. Kad nešto padne, jav
 | vatrozid | Raspberry Pi OS ga nema uključenog. Ako je uključen `ufw`: `sudo ufw allow 8080/tcp` |
 | pmtiles | Linux arm64 verzija s GitHuba (go-pmtiles), provjeriti u Tasku 7 |
 
-Ništa od ovoga još nismo probali na Piju. Probat ćemo u tasku gdje treba.
+Testove smo probali na Piju 13.12. (vidi dnevnik). Ostalo još nismo, probat ćemo u tasku gdje treba.
+
+## Promjene plana
+
+- 20.12.2026. Razdoblje 2 je išlo po planu: Task 2 i Task 3 (kod) su gotovi, od Taska 4 su gotovi `toDateKey` i `dayIndex`. `pickDaily` je ostao za razdoblje 3, kako je i bilo planirano.
+- 20.12.2026. Petrova pitanja za `sample.csv` (20 geo + 5 pop) još nisu gotova. Radi ih po uputama koje je dobio na satu 16.12. Kad ih pošalje, ja ih provjeravam i tek onda stavljam `verified=true`. Prebacujemo ih u razdoblje 3. Ne smetaju ostalom, jer se `pickDaily` može testirati i s izmišljenim pitanjima u testu.
+- 20.12.2026. Testovi rade i na Raspberry Piju (s Chromiumom umjesto Chromea), pa ćemo ih tamo pokretati prije svake provjere.
