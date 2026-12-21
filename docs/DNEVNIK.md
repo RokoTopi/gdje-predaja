@@ -111,3 +111,8 @@ Problemi: nije bilo.
 ## 2026-12-20 (nedjelja, doma)
 Nikola je ažurirao `docs/PLAN-RADA.md` (dio "Promjene plana"): razdoblje 2 je išlo po planu, `pickDaily` ostaje za razdoblje 3, a Petrova pitanja još nisu gotova.
 Problemi: nije bilo.
+
+## 2026-12-21 (ponedjeljak, doma)
+Matej je napisao izvještaj za drugu provjeru. Dogovorili smo da sutra ja pokazujem testove i provjeru pitanja s krivim retkom, Patrik bodove, a Nikola plan.
+Problemi: nije bilo.
+Dalje: provjera 22.12., onda praznici do 5.1.
