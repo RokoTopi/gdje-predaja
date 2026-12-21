@@ -1,1 +1,26 @@
 id,text,placeName,lat,lon,category,difficulty,source,verified,offensive,note
+geo-0001,Na kojem se otoku nalazi poznata plaža Zlatni rat?,"Brač, Zlatni rat kod Bola",43.2571,16.6346,geo,1,https://en.wikipedia.org/wiki/Zlatni_Rat,true,false,Hrvatska
+pop-0001,U kojem se mjestu nalazi poznata tvornica mineralne vode Jamnica?,"Jamnica Pisarovinska, Pisarovina",45.5994,15.8791,pop,3,https://en.wikipedia.org/wiki/Jamnica_(company),true,false,Hrvatska; punionica je u Jamnici Pisarovinskoj (općina Pisarovina)
+pop-0002,Gdje se nalazi Titov atomski bunker ARK D-0?,Konjic,43.6343,17.9949,pop,2,https://en.wikipedia.org/wiki/Armijska_Ratna_Komanda_D-0,true,false,"BiH; koordinate bunkera, oko 3 km od centra Konjica"
+meme-0001,Gdje se nalaze poznate kamene kugle koje su pronađene na području Bosne i Hercegovine?,"Zavidovići, Podubravlje",44.4415,18.1311,meme,3,https://hr.wikipedia.org/wiki/Semir_Osmanagi%C4%87,true,false,BiH; kugle su u Podubravlju kod Zavidovića
+pop-0003,U kojem je hrvatskom selu rođen Josip Broz Tito?,Kumrovec,46.0761,15.6782,pop,1,https://en.wikipedia.org/wiki/Kumrovec,true,false,Hrvatska
+pop-0004,U kojem je gradu održano drugo zasjedanje AVNOJ-a 1943. godine?,Jajce,44.3397,17.2712,pop,2,https://en.wikipedia.org/wiki/Jajce,true,false,"BiH, 29.11.1943."
+pop-0005,U kojem se gradu proizvodio automobil Yugo?,Kragujevac,44.0101,20.9172,pop,1,https://en.wikipedia.org/wiki/Yugo,true,false,"Srbija, Zastava"
+pop-0006,U kojem se gradu održava festival EXIT?,"Novi Sad, Petrovaradinska tvrđava",45.2525,19.8625,pop,1,https://en.wikipedia.org/wiki/Exit_(festival),true,false,Srbija
+geo-0002,Gdje se nalazi prirodni fenomen Đavolja varoš?,"Đavolja varoš, kod Kuršumlije",42.9931,21.4026,geo,2,https://en.wikipedia.org/wiki/%C4%90avolja_Varo%C5%A1,true,false,"Srbija, oko 30 km od Kuršumlije"
+pop-0007,U kojem se gradu održava festival animiranog filma Animafest?,Zagreb,45.8131,15.9775,pop,1,https://en.wikipedia.org/wiki/Animafest_Zagreb,true,false,Hrvatska
+pop-0008,U kojem se gradu u Bosni i Hercegovini nalazi velika željezara?,Zenica,44.2039,17.9078,pop,2,https://en.wikipedia.org/wiki/Zenica,true,false,BiH
+pop-0009,U kojem je gradu rođen nogometaš Jan Oblak?,Škofja Loka,46.1672,14.303,pop,2,https://en.wikipedia.org/wiki/Jan_Oblak,true,false,Slovenija
+geo-0003,Gdje se nalazi kanjon Rugova?,"Kanjon Rugova, kod Peći",42.6922,20.1686,geo,2,https://en.wikipedia.org/wiki/Rugova_Canyon,true,false,"Kosovo; koordinate kanjona, zapadno od Peći"
+geo-0004,Gdje se nalazi manastir Sveti Naum?,"Manastir Sveti Naum, kod Ohrida",40.9135,20.7425,geo,2,https://en.wikipedia.org/wiki/Monastery_of_Saint_Naum,true,false,"Sjeverna Makedonija, 29 km južno od Ohrida"
+pop-0010,U kojem je gradu rođen Toše Proeski?,Prilep,41.3444,21.5528,pop,2,https://en.wikipedia.org/wiki/To%C5%A1e_Proeski,true,false,Sjeverna Makedonija; odrastao je u Kruševu
+geo-0005,Gdje je otok s crkvom i zvonom želja?,"Blejski otok, Bled",46.3623,14.09,geo,1,https://en.wikipedia.org/wiki/Lake_Bled,true,false,Slovenija
+meme-0002,Gdje se nalazi fontana piva?,Žalec,46.2519,15.1634,meme,2,https://en.wikipedia.org/wiki/%C5%BDalec,true,false,"Slovenija, otvorena 2016."
+meme-0003,Gdje stoji spomenik Rockyju Balboi?,Žitište,45.4832,20.5524,meme,2,https://en.wikipedia.org/wiki/Statue_of_Rocky_Balboa_(%C5%BDiti%C5%A1te),true,false,"Srbija, kip iz 2007."
+meme-0004,Gdje je živio vampir Jure Grando?,Kringa,45.1831,13.8339,meme,3,https://en.wikipedia.org/wiki/Jure_Grando,true,false,"Hrvatska, Istra"
+meme-0005,Gdje se održava Olimpijada starih športova?,Brođanci,45.5435,18.4498,meme,3,https://hr.wikipedia.org/wiki/Bro%C4%91anci,true,false,"Hrvatska, kod Bizovca"
+meme-0006,Gdje se održava poznata utrka magaraca u Dalmaciji?,Tribunj,43.7562,15.7461,meme,3,https://en.wikipedia.org/wiki/Tribunj,true,false,Hrvatska
+meme-0007,Gdje se održava Kupusijada?,Mrčajevci,43.8671,20.5297,meme,2,https://en.wikipedia.org/wiki/Wedding_cabbage,true,false,"Srbija, kod Čačka"
+meme-0008,Gdje je kućica na stijeni usred Drine?,Bajina Bašta,43.9843,19.5666,meme,2,https://en.wikipedia.org/wiki/Drina_river_house,true,false,"Srbija; koordinate kućice, oko 1,5 km od centra"
+meme-0009,"Gdje je Klančić, jedna od najužih ulica na svijetu?",Vrbnik,45.0769,14.6754,meme,3,https://en.wikipedia.org/wiki/Vrbnik,true,false,"Hrvatska, otok Krk"
+meme-0010,Gdje se prvi put igrao picigin?,"Bačvice, Split",43.5019,16.446,meme,1,https://en.wikipedia.org/wiki/Picigin,true,false,Hrvatska

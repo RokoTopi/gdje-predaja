@@ -114,5 +114,9 @@ Problemi: nije bilo.
 
 ## 2026-12-21 (ponedjeljak, doma)
 Matej je napisao izvještaj za drugu provjeru. Dogovorili smo da sutra ja pokazujem testove i provjeru pitanja s krivim retkom, Patrik bodove, a Nikola plan.
-Problemi: nije bilo.
+
+U `data/questions/sample.csv` je upisano prvih 25 pitanja (5 geo, 10 pop, 10 meme), da profesor vidi kako će pitanja izgledati. Svako pitanje ima izvor (Wikipedia), a koordinate su provjerene na OpenStreetMapu.
+Problemi: dvije lokacije su bile pomaknute. Kringa je bila oko 5 km sjevernije, a kod Jamnice su koordinate bile za centar Pisarovine, iako je punionica u Jamnici Pisarovinskoj. Ispravljeno po OSM-u. Za bunker ARK D-0, kanjon Rugovu i kućicu na Drini stavljene su koordinate samog mjesta, a ne obližnjeg grada.
+Odluka: sva pitanja imaju `verified=true` već sada, a Nikola ih još provjerava. Ona koja ne prođu izbacit ćemo ili staviti na `false`. Plan je tražio 20 geo + 5 pop, ali ovaj set ima više pop i meme pitanja, jer bolje pokazuje kakva će pitanja biti u igri.
+Provjera: `python3 scripts/build_questions.py` -> `25 pitanja -> src/data/questions.json`.
 Dalje: provjera 22.12., onda praznici do 5.1.
